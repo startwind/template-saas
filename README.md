@@ -2,6 +2,10 @@
 
 A containerized starting point for new SaaS projects. It includes a React frontend, an Express API, PostgreSQL, email registration with double opt-in, login, logout, and a local email inbox. All runtime components run in containers. Docker Compose or Podman with a Compose provider is required on the host.
 
+> **Built for Nova Factory**
+>
+> This template is a perfect match for [Nova Factory](https://github.com/startwind/dark-factory-app).
+
 ## Quick start
 
 1. Copy `.env.example` to `.env` and replace `POSTGRES_PASSWORD` with a long random value.
