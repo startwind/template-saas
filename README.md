@@ -45,7 +45,8 @@ Use a long random alphanumeric database password: it is embedded in a connection
 
 ## Structure
 
-- `frontend/`: React application built with Vite and served by Nginx; `/api/` is proxied internally.
+- `frontend/`: React application built with Vite and served by Nginx; `/api/` is proxied internally. `src/` follows Atomic Design: `atoms`, `molecules`, `organisms`, `templates`, and `pages`, with API access in `services`.
+- `.agents/skills/frontend/`: shared frontend guidance for Codex and Claude; `.claude/skills/frontend` links to the same skill.
 - `backend/`: Express API, bcrypt password hashing, SMTP mail, and random confirmation and session tokens stored as hashes.
 - `compose.yaml`: services and persistent PostgreSQL volume. Only the web application and local Mailpit interface are exposed on the host.
 
